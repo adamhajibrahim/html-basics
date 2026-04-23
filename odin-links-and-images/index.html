@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Homepage</h1>
+    <!-- An absoulte link -->
+    <!-- (<a>) is for anchor adding (Href) is for hypertext reference-->
+    <!-- adding target specifes where the link will be opened-->
+    <!-- rel is used to decribe the relation between the current page and the linked (noopener, noreferrer)-->
+    <a href="https://www.theodinproject.com/about" target="_blank" rel="noreferrer"> 
+        About The Odin Project</a>
+    
+    <!-- A Relative link-->
+    <!-- the index and about page are in the same directory. That means we can use its name (about.html,
+      we don't need the scheme and domain of the destination-->
+    <!-- we placed about.html in it's own directory for more organization
+    adding the directory to the link with pages/ so it knows the location of 
+    the about.html relative to the index file -->
+    <!-- adding ./ your specifying to your code that it should start looking for the file/directory relative to the current
+     directory, adding this prevent issues-->
+    <a href="./pages/about.html">About</a>
+    <p>
+    </p>
+
+    <img src="./images/dog.jpg" alt="cute pug" height="310" width="310">
+    
+</body>
+</html>
